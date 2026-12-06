@@ -24,5 +24,5 @@ Next.js · PostgreSQL · Vercel · Redis · Stripe
 
 - LinkedIn: https://www.linkedin.com/in/sean-barrite-942a532b9
 - Skorops: https://skorops.com · LinkedIn: https://www.linkedin.com/company/skor-systems/ · Instagram: https://www.instagram.com/skor_ops
-- Orakl (AI news): https://bvaluable.com/orakl · Instagram: https://www.instagram.com/orakl_ai
+- Orakl (AI news): https://oraklnews.com · Instagram: https://www.instagram.com/orakl_ai
 - Location: San Diego, California (remote)
